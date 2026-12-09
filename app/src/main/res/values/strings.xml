@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Planer treningow</string>
+    <string name="Title">Planer treningów</string>
+    <string name="exerciseButton">LOSUJ ĆWICZENIE</string>
+    <string name="aktualneCwiczenie">Losuj ćwiczenie</string>
+    <string name="minusButton">-</string>
+    <string name="plusButton">+</string>
+    <string name="ktoreCwiczenie">0</string>
+    <string name="nextExButton">NASTĘPNE ĆWICZENIE</string>
+    <string name="resetButton">RESET</string>
+    <string name="sumaText">Łączna liczba serii: </string>
+    <string name="sumaLiczba">0</string>
+</resources>
